@@ -1,0 +1,17 @@
+Required libraries:
+	os 
+	asyncio
+
+Third-Party Libraries:
+	streamlit
+	speech_recognition
+	google.generativeai 
+	cv2 (OpenCV)
+	pygame
+	deepface
+	googletrans
+	dotenv
+	gtts
+
+TO RUN:
+	CMD -> "streamlit run design.py"
