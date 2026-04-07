@@ -10,7 +10,3 @@ EmoHeal AI is an intelligent, voice-based emotional therapy assistant that analy
 - 🗣️ **Text-to-Speech** using pyttsx3 or TTS APIs
 - 💻 Responsive Web UI using HTML, CSS, JavaScript
 - 🔁 Runs using python streamlit
-
-### Clone the repository
-git clone https://github.com/Sanjith-R/EmoHeal-AI.git
-cd EmoHeal-AI
